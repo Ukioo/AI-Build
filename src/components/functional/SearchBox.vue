@@ -42,7 +42,7 @@
       <div
         v-if="isActive && (searchResults.length > 0 || searchQuery)"
         class="search-results"
-        ref="searchResults"
+        ref="searchResultsContainer"
       >
         <!-- 搜索建议 -->
         <div v-if="!searchQuery && searchHistory.length > 0" class="search-section">
@@ -137,7 +137,7 @@ const contentStore = useContentStore()
 
 // 响应式状态
 const searchInput = ref<HTMLInputElement>()
-const searchResults = ref<HTMLElement>()
+const searchResultsContainer = ref<HTMLElement>()
 const searchQuery = ref('')
 const isActive = ref(false)
 const selectedIndex = ref(-1)
@@ -163,7 +163,7 @@ const handleFocus = () => {
 const handleBlur = (e: FocusEvent) => {
   // 延迟关闭，允许点击结果
   setTimeout(() => {
-    if (!searchResults.value?.contains(e.relatedTarget as Node)) {
+    if (!searchResultsContainer.value?.contains(e.relatedTarget as Node)) {
       isActive.value = false
       selectedIndex.value = -1
     }
