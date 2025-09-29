@@ -1,0 +1,125 @@
+:root {
+  // 亮色主题
+  --color-primary: #{$primary-blue};
+  --color-primary-hover: #0052CC;
+  --color-primary-light: #E6F3FF;
+  --color-primary-gradient: #{$primary-blue-gradient};
+  
+  --color-secondary: #{$secondary-purple};
+  --color-secondary-hover: #553C9A;
+  --color-secondary-light: #F3F0FF;
+  --color-secondary-gradient: #{$secondary-purple-gradient};
+  
+  --color-accent: #{$accent-cyan};
+  --color-accent-hover: #0891B2;
+  --color-accent-light: #E6FFFA;
+  --color-accent-gradient: #{$accent-cyan-gradient};
+  
+  // 文本颜色
+  --color-text-primary: #{$neutral-900};
+  --color-text-secondary: #{$neutral-600};
+  --color-text-tertiary: #{$neutral-500};
+  --color-text-inverse: #{$neutral-50};
+  --color-text-link: var(--color-primary);
+  --color-text-link-hover: var(--color-primary-hover);
+  
+  // 背景颜色
+  --color-bg-primary: #{$neutral-50};
+  --color-bg-secondary: #{$neutral-100};
+  --color-bg-tertiary: #{$neutral-200};
+  --color-bg-elevated: #{$neutral-50};
+  --color-bg-overlay: rgba(15, 23, 42, 0.8);
+  
+  // 边框颜色
+  --color-border-primary: #{$neutral-200};
+  --color-border-secondary: #{$neutral-300};
+  --color-border-focus: var(--color-primary);
+  
+  // 状态颜色
+  --color-success: #{$success};
+  --color-warning: #{$warning};
+  --color-error: #{$error};
+  --color-info: #{$info};
+  
+  // 字体
+  --font-family-base: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: 'Fira Code', 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+  
+  // 字体大小
+  --font-size-xs: #{$font-size-xs};
+  --font-size-sm: #{$font-size-sm};
+  --font-size-base: #{$font-size-base};
+  --font-size-lg: #{$font-size-lg};
+  --font-size-xl: #{$font-size-xl};
+  --font-size-2xl: #{$font-size-2xl};
+  --font-size-3xl: #{$font-size-3xl};
+  --font-size-4xl: #{$font-size-4xl};
+  --font-size-5xl: #{$font-size-5xl};
+  
+  // 字重
+  --font-weight-light: #{$font-weight-light};
+  --font-weight-normal: #{$font-weight-normal};
+  --font-weight-medium: #{$font-weight-medium};
+  --font-weight-semibold: #{$font-weight-semibold};
+  --font-weight-bold: #{$font-weight-bold};
+  
+  // 行高
+  --line-height-tight: #{$line-height-tight};
+  --line-height-normal: #{$line-height-normal};
+  --line-height-relaxed: #{$line-height-relaxed};
+  
+  // 间距
+  --spacing-xs: #{$spacing-1};
+  --spacing-sm: #{$spacing-2};
+  --spacing-md: #{$spacing-4};
+  --spacing-lg: #{$spacing-6};
+  --spacing-xl: #{$spacing-8};
+  --spacing-2xl: #{$spacing-12};
+  
+  // 圆角
+  --radius-sm: #{$radius-sm};
+  --radius-md: #{$radius-md};
+  --radius-lg: #{$radius-lg};
+  --radius-xl: #{$radius-xl};
+  --radius-2xl: #{$radius-2xl};
+  --radius-full: #{$radius-full};
+  
+  // 阴影
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+  --shadow-glow: #{$shadow-glow};
+  
+  // 动画
+  --transition-fast: #{$transition-fast};
+  --transition-normal: #{$transition-normal};
+  --transition-slow: #{$transition-slow};
+  
+  // 科技风格特效
+  --glow-primary: #{$glow-primary};
+  --glow-accent: #{$glow-accent};
+  --grid-pattern: #{$grid-pattern};
+}
+
+// 暗色主题
+.theme-dark {
+  --color-text-primary: #{$neutral-100};
+  --color-text-secondary: #{$neutral-300};
+  --color-text-tertiary: #{$neutral-400};
+  --color-text-inverse: #{$neutral-900};
+  
+  --color-bg-primary: #{$neutral-900};
+  --color-bg-secondary: #{$neutral-800};
+  --color-bg-tertiary: #{$neutral-700};
+  --color-bg-elevated: #{$neutral-800};
+  --color-bg-overlay: rgba(248, 250, 252, 0.1);
+  
+  --color-border-primary: #{$neutral-700};
+  --color-border-secondary: #{$neutral-600};
+  
+  // 暗色主题下的发光效果增强
+  --glow-primary: 0 0 30px rgba(0, 102, 255, 0.6);
+  --glow-accent: 0 0 30px rgba(6, 182, 212, 0.6);
+  --shadow-glow: 0 0 25px rgba(6, 182, 212, 0.4);
+}

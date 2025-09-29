@@ -1,0 +1,41 @@
+[
+  {
+    "id": "vue3-introduction",
+    "title": "Vue3 快速入门",
+    "description": "从零开始学习Vue3的基本概念和核心特性",
+    "category": "基础教程",
+    "level": "beginner",
+    "tags": ["基础", "入门", "featured"],
+    "order": 1,
+    "readingTime": 15,
+    "author": "Vue Team",
+    "lastUpdated": "2024-01-15T00:00:00.000Z",
+    "content": "# Vue3 快速入门\n\n## 什么是Vue3？\n\nVue3是Vue.js的最新版本，带来了许多激动人心的新特性..."
+  },
+  {
+    "id": "composition-api-basics",
+    "title": "Composition API 基础",
+    "description": "学习Vue3的Composition API，掌握新的组件编写方式",
+    "category": "核心概念",
+    "level": "intermediate",
+    "tags": ["composition-api", "响应式", "featured"],
+    "order": 2,
+    "readingTime": 25,
+    "author": "Vue Team",
+    "lastUpdated": "2024-01-20T00:00:00.000Z",
+    "content": "# Composition API 基础\n\n## 为什么需要Composition API？\n\nComposition API解决了Vue2中的一些限制..."
+  },
+  {
+    "id": "reactivity-system",
+    "title": "响应式系统深入",
+    "description": "深入理解Vue3的响应式系统原理和最佳实践",
+    "category": "高级特性",
+    "level": "advanced",
+    "tags": ["响应式", "原理", "进阶"],
+    "order": 3,
+    "readingTime": 35,
+    "author": "Vue Team",
+    "lastUpdated": "2024-01-25T00:00:00.000Z",
+    "content": "# 响应式系统深入\n\n## Vue3响应式原理\n\nVue3使用Proxy替代了Vue2的Object.defineProperty..."
+  }
+]
