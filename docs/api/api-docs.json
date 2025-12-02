@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ref",
+    "name": "ref",
+    "type": "function",
+    "signature": "ref<T>(value: T): Ref<T>",
+    "description": "创建一个响应式引用对象，包含一个指向内部值的响应式引用",
+    "parameters": [
+      {
+        "name": "value",
+        "type": "T",
+        "required": true,
+        "description": "初始值"
+      }
+    ],
+    "returns": {
+      "type": "Ref<T>",
+      "description": "响应式引用对象"
+    },
+    "examples": [],
+    "category": "响应式API",
+    "since": "3.0.0"
+  },
+  {
+    "id": "reactive",
+    "name": "reactive",
+    "type": "function",
+    "signature": "reactive<T extends object>(target: T): UnwrapNestedRefs<T>",
+    "description": "创建一个响应式代理对象，深层响应式转换会影响对象内部所有嵌套的属性",
+    "parameters": [
+      {
+        "name": "target",
+        "type": "T extends object",
+        "required": true,
+        "description": "要转换为响应式的对象"
+      }
+    ],
+    "returns": {
+      "type": "UnwrapNestedRefs<T>",
+      "description": "响应式代理对象"
+    },
+    "examples": [],
+    "category": "响应式API",
+    "since": "3.0.0"
+  },
+  {
+    "id": "computed",
+    "name": "computed",
+    "type": "function",
+    "signature": "computed<T>(getter: () => T): ComputedRef<T>",
+    "description": "创建一个计算属性引用，会根据其依赖的响应式数据变化而重新计算",
+    "parameters": [
+      {
+        "name": "getter",
+        "type": "() => T",
+        "required": true,
+        "description": "计算函数"
+      }
+    ],
+    "returns": {
+      "type": "ComputedRef<T>",
+      "description": "计算属性引用"
+    },
+    "examples": [],
+    "category": "响应式API",
+    "since": "3.0.0"
+  },
+  {
+    "id": "watch",
+    "name": "watch",
+    "type": "function",
+    "signature": "watch<T>(source: WatchSource<T>, callback: WatchCallback<T>, options?: WatchOptions): WatchStopHandle",
+    "description": "侦听一个或多个响应式数据源，并在数据源变化时调用所给的回调函数",
+    "parameters": [
+      {
+        "name": "source",
+        "type": "WatchSource<T>",
+        "required": true,
+        "description": "要侦听的数据源"
+      },
+      {
+        "name": "callback",
+        "type": "WatchCallback<T>",
+        "required": true,
+        "description": "回调函数"
+      },
+      {
+        "name": "options",
+        "type": "WatchOptions",
+        "required": false,
+        "description": "侦听选项"
+      }
+    ],
+    "returns": {
+      "type": "WatchStopHandle",
+      "description": "停止侦听的函数"
+    },
+    "examples": [],
+    "category": "响应式API",
+    "since": "3.0.0"
+  },
+  {
+    "id": "onMounted",
+    "name": "onMounted",
+    "type": "function",
+    "signature": "onMounted(hook: () => void): void",
+    "description": "注册一个在组件挂载完成后执行的钩子",
+    "parameters": [
+      {
+        "name": "hook",
+        "type": "() => void",
+        "required": true,
+        "description": "要执行的钩子函数"
+      }
+    ],
+    "returns": {
+      "type": "void",
+      "description": "无返回值"
+    },
+    "examples": [],
+    "category": "生命周期",
+    "since": "3.0.0"
+  },
+  {
+    "id": "createApp",
+    "name": "createApp",
+    "type": "function",
+    "signature": "createApp(rootComponent: Component, rootProps?: object): App",
+    "description": "创建一个应用实例",
+    "parameters": [
+      {
+        "name": "rootComponent",
+        "type": "Component",
+        "required": true,
+        "description": "根组件"
+      },
+      {
+        "name": "rootProps",
+        "type": "object",
+        "required": false,
+        "description": "传递给根组件的props"
+      }
+    ],
+    "returns": {
+      "type": "App",
+      "description": "应用实例"
+    },
+    "examples": [],
+    "category": "应用API",
+    "since": "3.0.0"
+  }
+]
